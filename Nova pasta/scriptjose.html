@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <title> </title>
+    <head>
+        <style>
+  .caixa { 
+    position: absolute; 
+    width: 100px; height: 100px; 
+  }
+  
+  .azul { 
+    background: blue; 
+    z-index: 1; 
+    top: 0; left: 0; 
+  }
+  
+  .vermelha { 
+    background: red; 
+    z-index: 2; /* Fica na frente da azul */
+    top: 30px; left: 30px; 
+  }
+</style>
+
+<div class="caixa azul">Z-1</div>
+<div class="caixa vermelha">Z-2</div>
+   
+</head>
+    <body>
+
+    </body>
+</html>
